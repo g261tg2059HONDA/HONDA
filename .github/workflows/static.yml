@@ -41,3 +41,13 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>僕のポートフォリオ</title>
+    </head>
+    <body>
+        <h1>Hello, World!</h1>
+        <p>僕のWebサイトへようこそ！</p>
+    </body>
+</html>
